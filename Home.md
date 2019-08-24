@@ -1,15 +1,15 @@
 Welcome to the Lab-1 wiki!
-# GitHub desktop and Gitshell
+## GitHub desktop and Gitshell
 
-# Zen Hub Plugin
+## Zen Hub Plugin
 
-# Creatly account
+## Creatly account
 
-# Web storm 
+## Web storm 
 
-# Brackets
+## Brackets
 
-# Ionic CLI
+## Ionic CLI
 
-# Node and NPM
+## Node and NPM
 
